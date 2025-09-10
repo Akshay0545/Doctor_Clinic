@@ -1,0 +1,24 @@
+{
+  "name": "dental-screening-reports",
+  "version": "1.0.0",
+  "description": "MERN app for dental screening reports with annotation and PDF generation",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["dental", "screening", "reports", "mern", "annotation"],
+  "author": "Dental Screening App",
+  "license": "MIT"
+}
